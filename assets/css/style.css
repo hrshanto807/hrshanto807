@@ -328,6 +328,10 @@ h1, h2, h3, h4, h5 {
     font-weight: 600;
 }
 
+.pulse-text-mobile {
+    display: none;
+}
+
 .pulse-dot {
     width: 8px;
     height: 8px;
@@ -1325,6 +1329,7 @@ h1, h2, h3, h4, h5 {
     position: absolute;
     top: 10px;
     left: 14px;
+    max-width: calc(100% - 155px);
     font-family: var(--font-mono);
     font-size: 0.72rem;
     color: #f8fafc;
@@ -1340,8 +1345,15 @@ h1, h2, h3, h4, h5 {
     backdrop-filter: blur(4px);
 }
 
+.project-screen-badge span:last-child {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
 .rec-dot {
     position: relative;
+    flex-shrink: 0;
     width: 8px;
     height: 8px;
     border-radius: 50%;
@@ -1854,6 +1866,7 @@ h1, h2, h3, h4, h5 {
     display: flex;
     align-items: center;
     gap: 1.5rem;
+    padding-right: 4rem;
 }
 
 .footer-link:hover {

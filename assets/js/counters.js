@@ -68,15 +68,19 @@
     if ('IntersectionObserver' in window) {
         const revealObserver = new IntersectionObserver((entries) => {
             entries.forEach((entry) => {
-                if (entry.isIntersecting) {
+                if (entry.isIntersecting || entry.boundingClientRect.top < window.innerHeight) {
                     entry.target.classList.add('revealed');
                     revealObserver.unobserve(entry.target);
                 }
             });
-        }, { threshold: 0.15 });
+        }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
 
         revealElements.forEach((el) => {
-            revealObserver.observe(el);
+            if (el.getBoundingClientRect().top < window.innerHeight) {
+                el.classList.add('revealed');
+            } else {
+                revealObserver.observe(el);
+            }
         });
     } else {
         revealElements.forEach((el) => el.classList.add('revealed'));
