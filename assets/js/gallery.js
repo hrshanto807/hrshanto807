@@ -1317,6 +1317,158 @@
                     desc: 'Security matrix controlling role permissions across Admin, Manager, and Sales Specialist for invoicing, returns, and discounts.'
                 }
             ]
+        },
+        'hospital': {
+            title: 'MediCare HMS – Enterprise Hospital & Diagnostic ERP [19 Production Views]',
+            caption: 'Full-cycle Ibne Sina-scale Hospital, Diagnostic Lab (LIS), FEFO Pharmacy, IPD/Bed Census, Operation Theater, Doctor Share & Double-Entry Accounting platform built with Laravel, Livewire, MySQL & Redis.',
+            slides: [
+                {
+                    src: 'assets/images/projects/hospital/01_login.png',
+                    device: '01. Role-Based Clinical & Admin Authentication Portal (1440×900)',
+                    desc: 'Secure branch-aware login gatekeeper supporting Super Admin, Doctor, Nurse, Lab Technologist, Pathologist, Pharmacist, and Accounts roles.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/02_dashboard.png',
+                    device: '02. Executive Hospital Command Dashboard (1440×900)',
+                    desc: 'Real-time clinical & financial overview tracking OPD queue volume, IPD bed occupancy, daily cash collections, pending lab orders, and expiring pharmacy batches.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/03_opd_patients.png',
+                    device: '03. Patient Registration & Master Patient Index (UHID)',
+                    desc: 'Atomic UHID generator with duplicate detection, demographics, allergies, chronic conditions, and emergency contacts.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/04_opd_appointments.png',
+                    device: '04. OPD Appointment Scheduling & Token Allocation',
+                    desc: 'Doctor shift scheduling, slot capacity control, and atomic per-doctor daily token queue generation.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/05_opd_workbench.png',
+                    device: '05. Doctor Clinical Workbench & e-Prescription',
+                    desc: 'Vitals review, clinical diagnosis, structured e-prescription builder, and one-click lab or IPD admission orders.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/06_opd_token_board.png',
+                    device: '06. Live OPD Waiting Room Token Display Board',
+                    desc: 'Real-time floor token calling screen showing active consultations and next patients in queue.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/07_lab_collection.png',
+                    device: '07. Diagnostic Lab Sample Collection & Barcode Desk',
+                    desc: 'Specimen tracking workflow generating unique sample barcodes for pathology, biochemistry, and microbiology orders.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/08_lab_results.png',
+                    device: '08. Laboratory Result Entry & Reference Range Flagging',
+                    desc: 'Technologist result entry interface automatically highlighting abnormal and critical panic values.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/09_lab_verify.png',
+                    device: '09. Pathologist Verification & QR-Verified PDF Release',
+                    desc: 'Final clinical verification console locking lab results and generating QR-verifiable patient PDF reports.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/10_ipd_beds.png',
+                    device: '10. Real-Time IPD Ward & Bed Census Board',
+                    desc: 'Live bed occupancy board across ICU, CCU, Cabin, and General Wards with vacant, occupied, and cleaning states.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/11_ipd_admissions.png',
+                    device: '11. Inpatient Admission & Discharge Management',
+                    desc: 'Atomic bed-locked admissions, advance deposits, daily midnight charge posting, and final discharge clearance.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/12_ipd_nursing.png',
+                    device: '12. Nursing Station, Vitals & Medication Chart (MAR)',
+                    desc: 'Inpatient nursing log tracking scheduled medication administration, vitals charting, and shift handover notes.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/13_ipd_ot.png',
+                    device: '13. Operation Theater (OT) Scheduling & Roster',
+                    desc: 'Surgical room booking with surgeon/anesthetist conflict checks, pre-op checklists, and OT fee posting.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/14_pharmacy_pos.png',
+                    device: '14. Hospital Pharmacy Counter POS (FEFO Dispensing)',
+                    desc: 'Fast prescription and walk-in dispensing automatically deducting from earliest-expiry non-expired batches.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/15_pharmacy_stock.png',
+                    device: '15. Central Medical Store & Batch Inventory Ledger',
+                    desc: 'Immutable stock movement ledger tracking GRN purchases, ward indents, returns, and batch quantities.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/16_pharmacy_expiry.png',
+                    device: '16. Pharmacy Batch Expiry & Reorder Alert Center',
+                    desc: 'Proactive 30/60/90-day batch expiry monitoring and reorder threshold alerts to eliminate wastage.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/17_billing_desk.png',
+                    device: '17. Centralized Patient Folio & Billing Desk',
+                    desc: 'Unified patient billing combining OPD, Lab, IPD, OT, and Pharmacy charges with Manager PIN discount/void protection.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/18_billing_commissions.png',
+                    device: '18. Automated Doctor Commission & Share Settlement',
+                    desc: 'Rule-based doctor share accrual and settlement ledger across consultations and diagnostic referrals.'
+                },
+                {
+                    src: 'assets/images/projects/hospital/19_billing_ledger.png',
+                    device: '19. Hospital Double-Entry General Ledger & Trial Balance',
+                    desc: 'Balanced accounting journal and trial balance tracking cash, receivables, revenues, and reversals.'
+                }
+            ]
+        },
+        'restaurant': {
+            title: 'Enterprise RMS – Multi-Outlet Restaurant POS & KDS [9 Production Views]',
+            caption: 'Single-instance multi-outlet Restaurant POS, Real-Time Kitchen Display System (KDS), Automated Recipe/BOM Inventory, QR Self-Ordering, Delivery Dispatch & Double-Entry Accounting built with Laravel 13, Inertia & Vue 3.',
+            slides: [
+                {
+                    src: 'assets/images/projects/restaurant/01_login.png',
+                    device: '01. Clean Luxury Light Authentication Portal (1440×900)',
+                    desc: 'Outlet-scoped RBAC login gateway supporting Super Admin, Outlet Manager, Cashier, Waiter, Chef/KDS, and Accountant roles.'
+                },
+                {
+                    src: 'assets/images/projects/restaurant/02_dashboard.png',
+                    device: '02. Executive Outlet Overview & Audit Telemetry (1440×900)',
+                    desc: 'Clean Luxury Light dashboard featuring outlet switcher, active outlet metrics, and immutable append-only audit log stream.'
+                },
+                {
+                    src: 'assets/images/projects/restaurant/03_floors_tables.png',
+                    device: '03. Visual Floor Plan, Live Tables & QR Tokens',
+                    desc: 'Interactive dining floor map tracking Available, Occupied, Bill Printed, and Reserved tables with unique QR self-ordering tokens.'
+                },
+                {
+                    src: 'assets/images/projects/restaurant/04_menu_catalog.png',
+                    device: '04. Menu Catalog, Variants, Modifiers & 86\'d Control',
+                    desc: 'Outlet-scoped dish catalog with Regular/Large variants, Spice/Add-on modifiers, station routing, and instant 86\'d availability toggle.'
+                },
+                {
+                    src: 'assets/images/projects/restaurant/05_touch_pos.png',
+                    device: '05. High-Speed Touch POS Terminal & Shift Register',
+                    desc: 'Split-pane POS terminal with Dine-In/Takeaway/Delivery modes, live cart, shift cash register open/close, idempotent payments, and 80mm thermal receipts.'
+                },
+                {
+                    src: 'assets/images/projects/restaurant/06_kitchen_kds.png',
+                    device: '06. Real-Time Kitchen Display System (KDS) & Expo',
+                    desc: 'Station-routed KOT queue (Grill, Bar, Wok, Pastry) with color-coded prep timers and 1-tap Start/Ready/Served bump controls.'
+                },
+                {
+                    src: 'assets/images/projects/restaurant/07_inventory_bom.png',
+                    device: '07. Recipe BOM Auto-Deduction & Raw Stock Ledger',
+                    desc: 'Milli-unit raw ingredient inventory with automatic BOM deduction on POS orders, GRN receiving, wastage logging, and low-stock alerts.'
+                },
+                {
+                    src: 'assets/images/projects/restaurant/08_delivery_crm.png',
+                    device: '08. Delivery Rider Dispatch & Loyalty CRM',
+                    desc: 'Zone-based delivery rider assignment, COD tracking, and customer loyalty point earn/redeem ledger.'
+                },
+                {
+                    src: 'assets/images/projects/restaurant/09_accounting_pl.png',
+                    device: '09. Double-Entry Accounting, Trial Balance & Food Cost %',
+                    desc: 'Automated sales, VAT, service charge, and BOM COGS journal postings with live Trial Balance verification and period locking.'
+                }
+            ]
         }
     };
 
