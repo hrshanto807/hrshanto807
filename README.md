@@ -5,6 +5,7 @@
 **Senior Full-Stack Software Engineer • Laravel • MySQL • Redis • Vue.js • Docker**
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hrshanto.vercel.app-6366f1?style=flat-square&logo=vercel&logoColor=white)](https://hrshanto.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hrsanto)
 [![Email](https://img.shields.io/badge/Email-shantorhaman81%40gmail.com-06b6d4?style=flat-square&logo=gmail&logoColor=white)](mailto:shantorhaman81@gmail.com)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-Connect-10b981?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/8801738450807)
 
