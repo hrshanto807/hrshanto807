@@ -21,14 +21,6 @@
 
 ---
 
-### 🛠️ Tech Stack
-
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=php,laravel,mysql,postgres,redis,vue,nextjs,js,ts,tailwind,docker,nginx,linux,git,githubactions,nodejs&theme=dark&perline=8" alt="Tech Stack" />
-</div>
-
----
-
 ### 📊 GitHub Analytics
 
 <div align="center">
