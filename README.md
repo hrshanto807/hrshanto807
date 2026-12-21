@@ -24,14 +24,8 @@
 ### 📊 GitHub Analytics
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=hrshanto807&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="175" src="https://streak-stats.demolab.com?user=hrshanto807&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=hrshanto807&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0d1117" alt="Top Languages" />
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=hrshanto807&theme=tokyonight&hide_border=true&background=0d1117" alt="GitHub Streak" />
 </div>
 
 <br/>
